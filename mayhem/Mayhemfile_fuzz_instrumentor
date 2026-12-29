@@ -1,0 +1,9 @@
+project: savantenvs/atheris
+target: fuzz-instrumentor
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-instrumentor/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-instrumentor
+    libfuzzer: true
+    timeout: 30

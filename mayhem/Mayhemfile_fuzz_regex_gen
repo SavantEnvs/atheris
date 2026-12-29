@@ -1,0 +1,9 @@
+project: savantenvs/atheris
+target: fuzz-regex-gen
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-regex-gen/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-regex-gen
+    libfuzzer: true
+    timeout: 30

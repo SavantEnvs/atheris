@@ -1,0 +1,9 @@
+project: savantenvs/atheris
+target: fuzz-patch-code
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-patch-code/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-patch-code
+    libfuzzer: true
+    timeout: 30
